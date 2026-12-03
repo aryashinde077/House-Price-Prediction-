@@ -36,3 +36,8 @@ The model was evaluated using:
 
 ## Conclusion
 This project demonstrates how Machine Learning can be used to predict house prices using property features. It provides practical experience in data preprocessing, data visualization, model training and evaluation.
+
+## Project Visualizations
+
+### 1. Distribution of House Prices
+![Distribution of House Prices](Screenshot%202026-12-03%20201752.png)
