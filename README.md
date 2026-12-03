@@ -50,3 +50,6 @@ This project demonstrates how Machine Learning can be used to predict house pric
 
 ### 4. Model Evaluation Results
 ![Model Evaluation Results](Screenshot%202026-12-03%20202034.png)
+
+### 5. House Price Feature Importance
+![House Price Feature Importance](Screenshot%202026-12-03%20202102.png)
