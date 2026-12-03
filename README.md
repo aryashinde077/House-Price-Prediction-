@@ -41,3 +41,6 @@ This project demonstrates how Machine Learning can be used to predict house pric
 
 ### 1. Distribution of House Prices
 ![Distribution of House Prices](Screenshot%202026-12-03%20201752.png)
+
+### 2. House Area vs House Price
+![House Area vs House Price](Screenshot%202026-12-03%20201810.png)
